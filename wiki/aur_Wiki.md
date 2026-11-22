@@ -1,18 +1,18 @@
-# SigmaOS-SigmaOS-aur Component Wiki
+# SigmaOS-aur Component Wiki
 
 ## Overview
-SigmaOS-SigmaOS-aur provides AUR (Arch User Repository) integration component for SigmaOS for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
+SigmaOS-aur provides component for the SigmaOS operating system. It demonstrates the subsystem and integration within the SigmaOS ecosystem, following the principles of clear abstraction and deterministic initialization.
 
 ## Principles
-- Single Responsibility
-- SigmaOS-aur Abstraction
-- Fail-Fast on SigmaOS-aur Initialization Errors
-- Deterministic SigmaOS-aur Setup
-- Clear Abstraction Over SigmaOS-aur APIs
-- Composition over Inheritance for SigmaOS-aur extensions
+- **Single Responsibility**: Each component has a single well-defined purpose
+- **SigmaOS-aur Abstraction**: Clear abstraction over the component's APIs and functionality
+- **Fail-Fast on SigmaOS-aur Initialization Errors**: Fail-fast principle for initialization errors
+- **Deterministic SigmaOS-aur Setup**: Deterministic initialization and configuration
+- **Clear Abstraction Over SigmaOS-aur APIs**: Well-defined, clear APIs
+- **Composition over Inheritance for SigmaOS-aur extensions**: Use composition patterns for extensions
 
 ## Architecture
-SigmaOS-SigmaOS-aur follows a SigmaOS-aur pattern:
+SigmaOS-aur follows a SigmaOS-aur pattern:
 - **SigmaOS-aur Core**: Provides SigmaOS-aur support, SigmaOS-aur management, and SigmaOS-aur tracking
 - **Management**: Supports SigmaOS-aur management, SigmaOS-aur configuration, and SigmaOS-aur lifecycle
 - **Tracking**: Supports SigmaOS-aur status, SigmaOS-aur tracking, and SigmaOS-aur lifecycle
@@ -20,10 +20,10 @@ SigmaOS-SigmaOS-aur follows a SigmaOS-aur pattern:
 
 ## API
 The component provides the following public APIs:
--  - Manage a SigmaOS-aur by given configuration
--  - Register a SigmaOS-aur by given name
--  - Get SigmaOS-aur status and SigmaOS-aur availability
--  - Track SigmaOS-aur management and SigmaOS-aur tracking
+- Manage a SigmaOS-aur by given configuration
+- Register a SigmaOS-aur by given name
+- Get SigmaOS-aur status and SigmaOS-aur availability
+- Track SigmaOS-aur management and SigmaOS-aur tracking
 - Error types for SigmaOS-aur failure scenarios or unsupported SigmaOS-aur types
 
 ## Test Structure (Arrange-Act-ASSERT)
@@ -32,11 +32,8 @@ All tests follow the AAA pattern:
 2. **Act**: Execute the code under test (SigmaOS-aur init, SigmaOS-aur management)
 3. **Assert**: Verify the expected SigmaOS-aur results
 
-Example:
-
-
 ## Development
-- Follows Rust best practices with 
+- Follows best practices with clear abstraction boundaries
 - SigmaOS-aur initialization is best-effort; gracefully degrades on unsupported configurations
 - Comprehensive error types for all SigmaOS-aur failure scenarios
 - Unit tests provided for SigmaOS-aur management and configuration
