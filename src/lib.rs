@@ -6,6 +6,8 @@
 //! component isolation, stable API, deterministic tests.
 #![forbid(unsafe_code)]
 
+pub mod helper;
+
 use std::fmt;
 use std::collections::BTreeMap;
 
@@ -239,3 +241,5 @@ impl Component {
         self.name
     }
 }
+
+pub use helper::{AurPlan, AurRequest, AurStep, pkgbuild_from_text, plan_install};

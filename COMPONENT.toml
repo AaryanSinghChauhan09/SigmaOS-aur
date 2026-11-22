@@ -4,13 +4,13 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "AUR (Arch User Repository) integration component for SigmaOS"
-upstream = []
+upstream = ["https://github.com/archlinux/aur"]
 
 [contract]
-provides = ["component"]
+provides = ["pkgbuild-model", "aur-helper-plan"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
 status = "Implemented"
-test_evidence = "Compiles and passes AAA unit tests"
+test_evidence = "cargo test: 10 tests pass (pkgbuild, helper plan)"
 next_milestone = "Hardware and runtime integration"
