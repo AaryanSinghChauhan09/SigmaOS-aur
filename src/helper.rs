@@ -1,3 +1,4 @@
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! AUR helper workflow — upstream `aur` helper semantics.
 //!
 //! The `aur` Arch helper wraps: RPC search/info → git clone of the AUR
