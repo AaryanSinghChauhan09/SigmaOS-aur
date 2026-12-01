@@ -37,4 +37,4 @@ Part of the SigmaOS multi-repository component ecosystem.
 - [[SigmaOS-yay]] - Full-featured AUR helper
 - [[SigmaOS-aurutils]] - AUR utility scripts
 - [[SigmaOS-pacman]] - Native package manager wrapper
-- [[SigmaOS-omarchy-menu]] - Application launcher
+- [[SigmaOS-menu]] - Application launcher
