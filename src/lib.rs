@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
-//! SigmaOS-aur — SigmaOS aur component inspired by Linux Mint / Omarchy / Arch Linux.
+//! SigmaOS-aur — SigmaOS aur component inspired by Linux Mint / SigmaOS / Arch Linux.
 //!
 //! Arch Linux PKGBUILD model: validated metadata, source+checksum pairs, deterministic render.
 //! Principles: single responsibility, fail-fast, defensive programming,
