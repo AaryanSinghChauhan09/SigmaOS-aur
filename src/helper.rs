@@ -76,7 +76,7 @@ pub fn plan_install(req: &AurRequest) -> Result<AurPlan, crate::PkgbuildError> {
     ];
     let build_cmds: Vec<String> = order
         .iter()
-        .map(|p| format!("makepkg -s --noconfirm -j{}", req.jobs.max(1)))
+        .map(|_p| format!("makepkg -s --noconfirm -j{}", req.jobs.max(1)))
         .collect();
     let install_cmd = format!("sudo pacman -U --needed {}", order.join(" "));
     let summary = format!("aur: {} packages → {}", order.len(), order.join(", "));
