@@ -79,12 +79,14 @@ pub fn plan_install(req: &AurRequest) -> Result<AurPlan, crate::PkgbuildError> {
         .map(|p| format!("makepkg -s --noconfirm -j{}", req.jobs.max(1)))
         .collect();
     let install_cmd = format!("sudo pacman -U --needed {}", order.join(" "));
-    let summary = format!(
-        "aur: {} packages → {}",
-        order.len(),
-        order.join(", ")
-    );
-    Ok(AurPlan { steps, install_order: order, build_cmds, install_cmd, summary })
+    let summary = format!("aur: {} packages → {}", order.len(), order.join(", "));
+    Ok(AurPlan {
+        steps,
+        install_order: order,
+        build_cmds,
+        install_cmd,
+        summary,
+    })
 }
 
 /// Parse a PKGBUILD file's metadata into a Pkgbuild (helper path).
@@ -151,7 +153,12 @@ mod tests {
 
     #[test]
     fn test_empty_packages_fails() {
-        let req = AurRequest { packages: vec![], with_makedepends: false, clean_after: false, jobs: 1 };
+        let req = AurRequest {
+            packages: vec![],
+            with_makedepends: false,
+            clean_after: false,
+            jobs: 1,
+        };
         assert!(plan_install(&req).is_err());
     }
 
