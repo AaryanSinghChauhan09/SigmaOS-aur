@@ -1,6 +1,6 @@
 ---
 name: sigmaos-aur-maintenance
-description: Maintain SigmaOS-aur (system): AUR (Arch User Repository) integration component for SigmaOS
+description: "Maintain SigmaOS-aur (system): AUR (Arch User Repository) integration component for SigmaOS"
 ---
 
 # SigmaOS-aur Maintenance & Parity Skill
