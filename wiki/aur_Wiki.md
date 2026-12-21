@@ -1,6 +1,6 @@
 # SigmaOS-aur Component Wiki
 
-AUR (Arch User Repository) integration component for SigmaOS
+AUR (Arch User Repository) helper - PKGBUILD retrieval and build orchestration
 
 ## Component contract
 
