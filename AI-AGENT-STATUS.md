@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-aur
-- **Description:** AUR (Arch User Repository) integration component for SigmaOS
+- **Description:** AUR (Arch User Repository) helper - PKGBUILD retrieval and build orchestration
 - **Implementation:** Rust — 4 source file(s), ~530 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
 - **Last commit:** docs(skill): sync skills/ mirror with filled .agents status (2026-12-21)
-- **Working tree:** clean
+- **Working tree:** 1 uncommitted change(s)
 
 ## Connection status
 

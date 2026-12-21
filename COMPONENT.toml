@@ -3,7 +3,7 @@ name = "SigmaOS-aur"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "AUR (Arch User Repository) integration component for SigmaOS"
+description = "AUR (Arch User Repository) helper - PKGBUILD retrieval and build orchestration"
 upstream = ["https://github.com/archlinux/aur"]
 
 [contract]
