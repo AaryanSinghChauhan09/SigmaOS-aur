@@ -19,18 +19,18 @@ Use this skill whenever modifying `SigmaOS-aur` code, tests, manifests, or docum
 | **Category** | Utilities |
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
-| **Tier** | Not recorded |
+| **Tier** | Tier 2 |
 | **Provides** | "pkgbuild-model", "aur-helper-plan" |
 | **Depends on** | "SigmaOS-system" |
 
 ## 2. Current Status
 
-- **Working State:** Not recorded
-- **Maturity:** Not recorded
-- **Test Evidence:** Not recorded
-- **Next Milestone:** Not recorded
-- **CI Workflows:** Not recorded
-- **Git State:** Not recorded
+- **Working State:** Implemented — see STATUS.md
+- **Maturity:** Implemented
+- **Test Evidence:** cargo test: 10 tests pass (pkgbuild, helper plan)
+- **Next Milestone:** Hardware and runtime integration
+- **CI Workflows:** component-ci.yml, rust-validation.yml
+- **Git State:** `main` @ d242475; uncommitted changes present
 
 ## 3. Rules & Guidelines
 
