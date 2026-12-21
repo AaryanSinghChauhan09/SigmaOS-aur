@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-aur
 - **Description:** AUR (Arch User Repository) integration component for SigmaOS
-- **Implementation:** Rust crate — 3 source file(s), ~520 LOC
+- **Implementation:** Rust — 4 source file(s), ~530 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
 - **Last commit:** docs(readme): convert wiki-style links to GitHub links; fix dead targets (2026-12-21)
