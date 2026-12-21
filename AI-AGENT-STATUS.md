@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust — 4 source file(s), ~530 LOC + 1 shell script(s), ~79 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** docs(readme): convert wiki-style links to GitHub links; fix dead targets (2026-12-21)
+- **Last commit:** docs(skill): sync skills/ mirror with filled .agents status (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
@@ -22,6 +22,15 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** pkgbuild-model, aur-helper-plan
 - **Depends on:** SigmaOS-system
+
+## What's next
+
+- **Declared maturity:** `Implemented`
+- **Next milestone:** Hardware and runtime integration
+- **Test evidence:** cargo test: 10 tests pass (pkgbuild, helper plan)
+- Declared next milestone: Hardware and runtime integration
+- Harden edge cases, extend differential tests against the reference behavior, and wire the component into the ISO image / dependent suites.
+- Agent entry points: `AGENTS.md` (rules), `STATUS.md` (current state + fleet connections), `COMPONENT.toml` (contract), `wiki/` (full docs).
 
 ## AI agent rules for future development
 
