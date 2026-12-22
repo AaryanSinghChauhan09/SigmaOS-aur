@@ -4,7 +4,7 @@ AUR (Arch User Repository) helper - PKGBUILD retrieval and build orchestration
 
 ## Component contract
 
-- **Provides:** pkgbuild-model, aur-helper-plan
+- **Provides:** `pkgbuild-model`, `aur-helper-plan`
 - **Depends on:** SigmaOS-system
 - **Maturity:** Implemented
 - **Language:** rust
