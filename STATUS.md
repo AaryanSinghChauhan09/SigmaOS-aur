@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** AUR (Arch User Repository) integration component for SigmaOS
+- **Description:** AUR (Arch User Repository) helper - PKGBUILD retrieval and build orchestration
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-aur` · Version `0.1.0` · Kind `aur_helper` · Category `Utilities`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No

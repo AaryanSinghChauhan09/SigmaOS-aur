@@ -1,6 +1,6 @@
 # SigmaOS-aur
 
-- **Description:** AUR (Arch User Repository) integration component for SigmaOS
+- **Description:** AUR (Arch User Repository) helper - PKGBUILD retrieval and build orchestration
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 3 source file(s), ~520 non-empty LOC
 - **Tests:** `tests/` present
